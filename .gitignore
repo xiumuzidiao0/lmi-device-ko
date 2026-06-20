@@ -1,0 +1,10 @@
+# Kernel source - too large
+linux-7.1/
+linux-7.1.tar.xz
+
+# External driver source (unused)
+rtl8821cu/
+
+# Temp files
+/tmp/
+*.tmp
